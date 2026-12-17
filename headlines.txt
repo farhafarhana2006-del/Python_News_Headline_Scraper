@@ -1,0 +1,30 @@
+Bill C-22's passage is a generational mistake
+OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM
+CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
+Gmail is still locking accounts out of the blue
+The end of Anna's Archive
+Opus5.5 safeguards trigger when asking about Huawei GPU and local models
+Own Your Phone
+PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)
+2027 is prime year
+Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About
+Windscribe Is Leaving Canada
+Linux privilege escalation on every kernel from v4.20
+Typography of Neon Genesis Evangelion (2019)
+FreeBSD 15.2
+Tapping Don't Allow did not stop an app from accessing camera in iOS
+JavaScript: Designing a Language in 10 Days
+Show HN: I'm 80 and built a wisdom playground with AI
+PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
+The case of the bug that caused network cards to catch fire
+Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
+Bach and the Musical Möbius Strip
+The campaign to push Northstar web browser into Linux distributions
+AI undermines decades of research on effective problem solving
+Upcoming Critical PHP Security Release
+TikTok Fined a Record $2B in Europe over 'Addictive Design'
+Micron and Apple expand partnership with American-made memory
+Opensky – Open-source alternative to OpenAI Skydive
+Gemini Live 1 and Gemini Live Duplex 1
+The Oldest Digital Signature (Hash-based signatures, part 1)
